@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07070c" />
+    <title>Shiva Kumar Kudumula | Computer Science Student & Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Shiva Kumar Kudumula — Computer Science Engineering student and full-stack developer building web applications with React, Node.js, MongoDB, and AI-powered projects."
+    />
+    <meta name="author" content="Shiva Kumar Kudumula" />
+    <meta
+      name="keywords"
+      content="Shiva Kumar Kudumula, Computer Science Engineering, full-stack development, React, Node.js, MongoDB, AI projects, web development, Hyderabad"
+    />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shiva Kumar Kudumula | Computer Science Student & Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Computer Science Engineering student focused on full-stack development, React, Node.js, MongoDB, and AI-powered web applications."
+    />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Shiva Kumar Kudumula" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Shiva Kumar Kudumula | Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Portfolio showcasing full-stack projects, skills, and experience in React, Node.js, MongoDB, and AI applications."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.classList.remove('light', 'dark');
+          document.documentElement.classList.add(theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
