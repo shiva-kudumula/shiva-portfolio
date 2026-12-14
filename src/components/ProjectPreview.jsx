@@ -3,12 +3,21 @@ export default function ProjectPreview({ project, featured = false }) {
 
   return (
     <div
-      className={`relative overflow-hidden bg-gradient-to-br ${project.gradient} ${height}`}
+      className={`relative overflow-hidden bg-slate-950 bg-gradient-to-br ${project.gradient} ${height}`}
       aria-hidden="true"
     >
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:22px_22px]" />
 
       {project.id === 'crackint' && <CrackIntPreview />}
+      {project.id === 'notesgenie' && (
+        <div className="relative flex h-full items-center justify-center p-6">
+          <div className="w-full max-w-xs rounded-xl border border-white/10 bg-black/25 p-4 text-xs text-sky-200">
+            <strong>NotesGenie</strong>
+            <p className="my-3 text-slate-200">Operating Systems.pdf</p>
+            <div className="flex gap-2">{['Ask', 'Quiz', 'Assess'].map(label => <span key={label} className="rounded bg-sky-400/10 px-2 py-1">{label}</span>)}</div>
+          </div>
+        </div>
+      )}
       {project.id === 'sai-ram' && <DiagnosticPreview />}
       {project.id === 'protodo' && <TodoPreview />}
     </div>
@@ -45,7 +54,7 @@ function DiagnosticPreview() {
         <p className="text-xs font-semibold tracking-wide text-emerald-200">SRI SAI RAM</p>
         <p className="mt-1 text-[11px] text-slate-300">Diagnostic Centre</p>
         <div className="mt-4 grid grid-cols-2 gap-2">
-          {['Lab Tests', 'Reports', 'Services', 'Contact'].map((item) => (
+          {['Lab Tests', 'Book a test', 'History', 'Admin'].map((item) => (
             <div
               key={item}
               className="rounded-lg border border-white/10 bg-black/20 px-3 py-2 text-center text-[11px] text-slate-200"
