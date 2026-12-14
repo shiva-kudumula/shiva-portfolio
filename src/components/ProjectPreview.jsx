@@ -3,7 +3,7 @@ export default function ProjectPreview({ project, featured = false }) {
 
   return (
     <div
-      className={`relative overflow-hidden bg-gradient-to-br ${project.gradient} ${height}`}
+      className={`relative overflow-hidden bg-slate-950 bg-gradient-to-br ${project.gradient} ${height}`}
       aria-hidden="true"
     >
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:22px_22px]" />
